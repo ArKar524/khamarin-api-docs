@@ -41,7 +41,7 @@
     "extra": {
         "laravel": {
             "providers": [
-                "Khamarin\\ApiDocs\\ApiDocsServiceProvider"
+                "Khamarin\\ApiDocs\\Providers\\ApiDocsServiceProvider"
             ]
         }
     },
